@@ -19,7 +19,7 @@ int wmain()
 	IMFVirtualCamera* cam = nullptr;
 	hr = MFCreateVirtualCamera(MFVirtualCameraType_SoftwareCameraSource,
 		MFVirtualCameraLifetime_Session, MFVirtualCameraAccess_CurrentUser,
-		L"CHAPXCREATOR Camera", CLSID_STR, nullptr, 0, &cam);
+		L"THECREATOR Camera", CLSID_STR, nullptr, 0, &cam);
 	if (FAILED(hr)) { printf("ERROR create 0x%08X\n", (unsigned)hr); fflush(stdout); return 4; }
 
 	hr = cam->Start(nullptr);
