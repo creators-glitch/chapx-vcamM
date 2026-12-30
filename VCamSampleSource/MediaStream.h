@@ -58,4 +58,6 @@ private:
 	wil::com_ptr_nothrow<IMFVideoSampleAllocatorEx> _allocator;
 	int _index;
 	MFTIME _nextFrameTime = 0;
+	UINT _cols = 1280;
+	UINT _rows = 720;
 };
